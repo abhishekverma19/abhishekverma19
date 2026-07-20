@@ -72,19 +72,19 @@ Developed a scalable Java EE e-commerce platform featuring secure authentication
 
 # 💻 Technical Expertise
 
-**Languages:** Java, Python, JavaScript, TypeScript, SQL, C++, C
+**Languages :** Java, Python, JavaScript, TypeScript, SQL, C++, C
 
-**Frontend:** React.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Responsive Web Design
+**Frontend :** React.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Responsive Web Design
 
-**Backend:** Node.js, Express.js, Java Servlets, JSP, JDBC, RESTful APIs
+**Backend :** Node.js, Express.js, Java Servlets, JSP, JDBC, RESTful APIs
 
-**Databases:** MongoDB, MySQL
+**Databases :** MongoDB, MySQL
 
-**AI & Data Science:** Google Gemini API, TensorFlow, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Plotly, Power BI
+**AI & Data Science :** Google Gemini API, TensorFlow, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Plotly, Power BI
 
-**Cloud & DevOps:** Docker, Oracle Cloud Infrastructure (OCI), Google Cloud Platform (GCP), GitHub Actions
+**Cloud & DevOps :** Docker, Oracle Cloud Infrastructure (OCI), Google Cloud Platform (GCP), GitHub Actions
 
-**Developer Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Eclipse, NetBeans, Apache Tomcat, Postman, Figma, Canva, Adobe Photoshop
+**Developer Tools :** Git, GitHub, VS Code, IntelliJ IDEA, Eclipse, NetBeans, Apache Tomcat, Postman, Figma, Canva, Adobe Photoshop
 
 ---
 
