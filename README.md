@@ -1,82 +1,59 @@
-# Hi there 👋 I'm Abhishek Verma
+<h1 align="center">Hi 👋, I'm Abhishek Verma</h1>
 
-### Full Stack Software Engineer | AI Engineer | Java Backend Developer
+<h3 align="center">
+Full Stack Software Engineer • AI Engineer • Backend Developer • Open Source Enthusiast
+</h3>
 
-I build scalable software products that combine **backend engineering, artificial intelligence, and modern web technologies** to solve real-world problems. My interests lie in designing efficient systems, developing intelligent applications, and delivering impactful digital experiences.
+<p align="center">
+Building scalable software, AI-powered applications, and modern web solutions that solve real-world problems.
+</p>
 
-I enjoy transforming ideas into production-ready applications with a strong focus on **clean architecture, performance, scalability, and user experience**.
+<p align="center">
+<a href="https://portfolioawi-308af.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome"></a>
+<a href="https://github.com/abhishekverma19"><img src="https://img.shields.io/github/followers/abhishekverma19?style=for-the-badge&logo=github"></a>
+<a href="https://www.linkedin.com/in/abhishek-prasad-verma-4a33482a3/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
+<a href="mailto:vermaawishek1234@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
+</p>
 
 ---
 
-## 🚀 Professional Summary
+# 🚀 About Me
 
-- 💻 Full Stack Software Engineer with expertise in **Java, MERN Stack, AI, and Data Analytics**
-- 🏗️ Built multiple end-to-end applications including **DataMind**, **StudyHub**, **GreenCart**, **BloodSync**, and **GadgetHub**
-- ⚙️ Strong experience developing RESTful APIs, backend systems, and responsive web applications
-- 🤖 Passionate about Artificial Intelligence, Large Language Models (LLMs), and intelligent automation
-- 📊 Experienced in building interactive dashboards, business intelligence solutions, and data-driven applications
-- ☁️ Familiar with modern cloud platforms, deployment workflows, and scalable software architecture
-- 📚 Strong understanding of **Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, and System Design**
-- 🌱 Continuously learning emerging technologies to build innovative and impactful software solutions
+- 💻 Full Stack Software Engineer specializing in **Java, MERN Stack, AI, and Data Analytics**
+- 🏗️ Built production-ready applications including **DataMind**, **StudyHub**, **GreenCart**, **BloodSync**, and **GadgetHub**
+- 🤖 Passionate about Artificial Intelligence, LLMs, Backend Engineering, and Cloud Technologies
+- ⚡ Experienced in developing secure REST APIs, scalable backend systems, and responsive web applications
+- 📊 Strong foundation in **Data Structures, Algorithms, System Design, OOP, DBMS, Operating Systems, and Computer Networks**
+- 🌱 Continuously learning **Distributed Systems, Microservices, Cloud Computing, Kubernetes, and AI Agents**
+- 🤝 Open to collaborating on impactful software products and open-source projects
 
 ---
 
 # 🏆 Featured Projects
 
-## 🧠 DataMind
-**AI-Powered Data Analytics Platform**
-
-An intelligent analytics platform that transforms raw datasets into actionable business insights using AI. Features automated preprocessing, exploratory data analysis, anomaly detection, KPI generation, interactive dashboards, and conversational data analysis powered by Large Language Models.
-
-**Tech:** React • TypeScript • Google Gemini API • Recharts • Tailwind CSS
-
----
-
-## 📚 StudyHub
-**AI-Powered Student Productivity Platform**
-
-A modern productivity ecosystem designed to improve academic performance through AI-assisted learning, task management, flashcards, Pomodoro sessions, GPA tracking, and personalized study tools.
-
-**Tech:** React • Node.js • Express • MongoDB • Tailwind CSS
+| Project | Description | Tech Stack |
+|----------|-------------|------------|
+| 🧠 **DataMind** | AI-powered analytics platform for intelligent business insights using Large Language Models. | React • TypeScript • Gemini API • Recharts |
+| 📚 **StudyHub** | AI-powered student productivity platform with task management, flashcards, Pomodoro, and GPA tracking. | MERN Stack • Tailwind CSS |
+| 🌱 **GreenCart** | Farm-to-consumer marketplace enabling farmers to sell directly without intermediaries. | MERN Stack • JWT |
+| 🩸 **BloodSync** | Blood donation & exchange management platform built using Java EE technologies. | Java • Servlets • JSP • JDBC • MySQL |
+| 🛒 **GadgetHub** | Full-stack Java e-commerce platform for electronic gadgets. | Java EE • MySQL |
 
 ---
 
-## 🌱 GreenCart
-**Farm-to-Consumer E-Commerce Platform**
-
-A MERN Stack marketplace connecting farmers directly with consumers, eliminating intermediaries and enabling transparent, fair-price agricultural commerce.
-
-**Tech:** MongoDB • Express • React • Node.js • JWT Authentication
-
----
-
-## 🩸 BloodSync
-**Blood Donation & Exchange Management System**
-
-A full-stack Java EE application that simplifies blood donation by securely connecting donors and recipients through intelligent request management and efficient database operations.
-
-**Tech:** Java • Servlets • JSP • JDBC • MySQL • Apache Tomcat
-
----
-
-## 🛒 GadgetHub
-**Java-Based E-Commerce Platform**
-
-A scalable e-commerce application for electronic gadgets featuring secure authentication, shopping cart management, order processing, and optimized relational database architecture.
-
-**Tech:** Java • Servlets • JSP • JDBC • MySQL
-
----
-
-# 💻 Technical Expertise
+# 💻 Tech Stack
 
 ### Languages
 
-Java • Python • JavaScript • TypeScript • SQL • C++ • C
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
 
 ### Frontend
 
-React.js • HTML5 • CSS3 • Tailwind CSS • Bootstrap • Responsive Design
+React • HTML5 • CSS3 • Tailwind CSS • Bootstrap
 
 ### Backend
 
@@ -86,91 +63,76 @@ Node.js • Express.js • Java Servlets • JSP • JDBC • REST APIs
 
 MongoDB • MySQL
 
-### Artificial Intelligence & Data Science
+### AI & Data Science
 
-Google Gemini API • TensorFlow • PyTorch • NumPy • Pandas • SciPy • Matplotlib • Plotly • Power BI
+TensorFlow • PyTorch • NumPy • Pandas • Plotly • Matplotlib • Google Gemini API • Power BI
 
 ### Cloud & DevOps
 
-Google Cloud • Oracle Cloud Infrastructure • Docker • GitHub Actions
+Docker • Oracle Cloud • Google Cloud • GitHub Actions
 
-### Tools & Technologies
+### Tools
 
 Git • GitHub • Postman • VS Code • IntelliJ IDEA • Eclipse • NetBeans • Apache Tomcat • Figma
 
 ---
 
-# 🎯 Areas of Interest
-
-- Backend Engineering
-- Full Stack Development
-- Artificial Intelligence
-- Large Language Models (LLMs)
-- Data Engineering
-- Distributed Systems
-- Cloud Computing
-- System Design
-- Software Architecture
-- Open Source
-
----
-
-# 🌍 Connect With Me
-
-💼 LinkedIn
-
-🌐 Portfolio
-
-💻 GitHub
-
-📧 Email
-
-🐦 X (Twitter)
-
-📷 Instagram
-
-💬 Discord
-
----
-
 # 📈 GitHub Analytics
 
-<!-- GitHub Stats -->
+<p align="center">
 
-<!-- GitHub Streak -->
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhishekverma19&show_icons=true&theme=tokyonight"/>
 
-<!-- Top Languages -->
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekverma19&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekverma19&theme=tokyonight"/>
+
+</p>
 
 ---
 
 # 🏅 Certifications
 
 - Oracle Cloud Infrastructure AI Foundations Associate
-- Oracle Cloud Infrastructure Foundations
+- Oracle Cloud Infrastructure Foundations Associate
 - Microsoft Power BI
 
 ---
 
-# 📚 Currently Exploring
+# 🌍 Connect With Me
 
-- Distributed Systems
-- Microservices Architecture
-- Kubernetes
-- AWS Cloud
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Multi-Agent Systems
-- Scalable Backend Engineering
+<p align="center">
+
+<a href="https://www.linkedin.com/in/abhishek-prasad-verma-4a33482a3/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://portfolioawi-308af.web.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+</a>
+
+<a href="https://github.com/abhishekverma19">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:vermaawishek1234@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
-# 🤝 Open to Opportunities
+# 💡 Philosophy
 
-I'm actively seeking opportunities where I can contribute to building scalable products, intelligent systems, and impactful software solutions.
-
-I enjoy collaborating on innovative projects involving **Full Stack Development**, **Backend Engineering**, **Artificial Intelligence**, **Cloud Technologies**, and **Data-Driven Applications**.
+> **"Great software is built by engineers who never stop learning, solving problems, and creating impact."**
 
 ---
 
-> **"Engineering is not just about writing code—it's about solving meaningful problems through technology."**
-
-⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
+<h3 align="center">
+⭐ Thanks for visiting my profile! Let's build something amazing together.
+</h3>
