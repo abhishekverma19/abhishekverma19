@@ -4,7 +4,7 @@
 
 I engineer **scalable software, AI-driven applications, and intelligent digital products** that solve meaningful real-world problems.
 
-My passion lies at the intersection of **Backend Engineering, Artificial Intelligence, Cloud Technologies, and Modern Web Development**, where I enjoy transforming complex ideas into secure, scalable, and production-ready software.
+My passion lies at the intersection of **Frontend/Backend Engineering, Artificial Intelligence, Cloud Technologies, and Modern Web Development**, where I enjoy transforming complex ideas into secure, scalable, and production-ready software.
 
 I believe exceptional software is built through **clean architecture, thoughtful system design, continuous learning, and relentless attention to engineering quality.**
 
