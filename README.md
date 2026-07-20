@@ -1,22 +1,166 @@
-# 💫 About Me:
-👨‍💻 CS (Data Science) student with strong engineering mindset<br>🚀 Built end-to-end projects like BloodSync, GadgetHub, and a Chat Application<br>🛠️ Skilled in Java, JDBC, Servlets, JSP, MySQL, Python, HTML, CSS, JavaScript<br>📚 Solid foundation in DSA, DBMS, OOPs, Computer Networks<br>🔧 Hands-on with Git, GitHub, Postman, VS Code, Eclipse, NetBeans<br>🧠 Focused on clean code, scalability, and real-world problem solving<br>📈 Interested in system design, backend development, and data-driven solutions<br>🤝 Strong in communication, teamwork, and time management<br>🌱 Always learning and improving through projects and practice
+# 👋 Hi, I'm Abhishek Verma
 
+### Full Stack Developer | AI Engineer | Java Backend Developer | Data Science Enthusiast
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/abhishek19) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/awi_v9050) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-prasad-verma-4a33482a3) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/AbhishekVerma) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AbhishekVerma) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishekprasadverma546@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abhishekverma19&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=abhishekverma19&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekverma19&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build scalable software that solves real-world problems through modern web technologies, AI, and data-driven solutions. Passionate about designing efficient systems, developing intuitive user experiences, and continuously learning emerging technologies.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=abhishekverma19&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/awishek19) 
+## 💫 About Me
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 💻 Full Stack Developer specializing in **Java EE, MERN Stack, AI Applications, and Data Analytics**
+- 🚀 Built production-level projects including **DataMind**, **StudyHub**, **BloodSync**, **GreenCart**, and **GadgetHub**
+- 🧠 Strong foundation in **Data Structures & Algorithms, OOP, DBMS, Computer Networks, Operating Systems, and System Design**
+- ⚙️ Experienced in building secure REST APIs, scalable backend architectures, and responsive web applications
+- 📊 Passionate about Artificial Intelligence, Data Science, and Business Intelligence
+- ☁️ Familiar with cloud technologies, deployment workflows, and modern development practices
+- 🔍 Focused on writing clean, maintainable, and scalable code following software engineering best practices
+- 🌱 Continuously learning advanced backend engineering, distributed systems, and AI technologies
+- 🤝 Strong believer in teamwork, leadership, ownership, and continuous improvement
+
+---
+
+## 🚀 What I'm Working On
+
+- 🤖 AI-powered applications using LLMs
+- 🌐 Scalable Full Stack Web Applications
+- 📊 Intelligent Data Analytics Platforms
+- ☁️ Cloud-ready Backend Systems
+- 🧩 Enterprise Software Solutions
+- ⚡ Modern MERN Stack Projects
+
+---
+
+## 🏆 Featured Projects
+
+### 📊 DataMind
+AI-powered analytics platform capable of analyzing CSV, Excel, and PDF datasets with intelligent visualizations, automated EDA, KPI generation, anomaly detection, and conversational AI insights.
+
+**Tech Stack:** React • TypeScript • Google Gemini API • Recharts • Tailwind CSS
+
+---
+
+### 📚 StudyHub
+An AI-powered student productivity platform featuring task management, Pomodoro timer, flashcards, GPA calculator, and smart learning assistance.
+
+**Tech Stack:** React • Node.js • Express • MongoDB • Tailwind CSS
+
+---
+
+### 🩸 BloodSync
+A Java EE web application connecting blood donors and recipients through secure authentication, efficient donor matching, and centralized request management.
+
+**Tech Stack:** Java • Servlets • JSP • JDBC • MySQL • Apache Tomcat
+
+---
+
+### 🌱 GreenCart
+Farm-to-consumer e-commerce platform enabling farmers to sell fresh agricultural products directly to customers without intermediaries.
+
+**Tech Stack:** MongoDB • Express • React • Node.js • JWT
+
+---
+
+### 🛒 GadgetHub
+A Java-based e-commerce platform for electronic gadgets featuring authentication, shopping cart, order processing, and secure backend architecture.
+
+**Tech Stack:** Java • Servlets • JSP • JDBC • MySQL
+
+---
+
+# 💻 Technical Skills
+
+### Programming Languages
+
+Java • Python • JavaScript • C++ • C • SQL
+
+### Frontend
+
+React.js • HTML5 • CSS3 • Tailwind CSS • Bootstrap • TypeScript
+
+### Backend
+
+Node.js • Express.js • Java Servlets • JSP • JDBC • REST APIs
+
+### Databases
+
+MongoDB • MySQL
+
+### AI & Data Science
+
+TensorFlow • PyTorch • NumPy • Pandas • SciPy • Matplotlib • Plotly • Power BI • Google Gemini API
+
+### Cloud & DevOps
+
+Google Cloud • Oracle Cloud • Docker • GitHub Actions
+
+### Tools
+
+Git • GitHub • Postman • VS Code • Eclipse • NetBeans • IntelliJ IDEA • Apache Tomcat • Figma • Canva • Adobe Photoshop
+
+---
+
+# 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Full Stack Development
+- Backend Engineering
+- Data Engineering
+- System Design
+- Distributed Systems
+- Cloud Computing
+- Data Analytics
+- Software Architecture
+- Open Source
+
+---
+
+# 🌐 Connect With Me
+
+- 💼 LinkedIn
+- 🌍 Portfolio
+- 💻 GitHub
+- 📧 Email
+- 🐦 X (Twitter)
+- 📷 Instagram
+- 💬 Discord
+
+---
+
+# 📈 GitHub Stats
+
+<!-- GitHub Stats Cards -->
+
+---
+
+# 🏅 Certifications
+
+- Oracle Cloud Infrastructure AI Foundations Associate
+- Oracle Cloud Infrastructure Foundations
+- Power BI
+
+---
+
+# 📚 Currently Learning
+
+- Advanced System Design
+- Microservices Architecture
+- Kubernetes
+- AWS Cloud
+- Distributed Systems
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Agentic Workflows
+
+---
+
+# 💡 Philosophy
+
+> *"Great software isn't just about writing code—it's about solving meaningful problems, creating impact, and continuously evolving as an engineer."*
+
+---
+
+## 📫 Let's Build Something Amazing Together!
+
+I'm always open to collaborating on innovative software projects, AI applications, open-source contributions, and exciting opportunities.
+
+⭐ **Feel free to explore my repositories and connect with me!**
