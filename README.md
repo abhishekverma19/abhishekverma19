@@ -1,97 +1,187 @@
-<h1 align="center">Hi 👋, I'm Abhishek Verma</h1>
+# Hi there 👋 I'm Abhishek Verma
 
-<h3 align="center">
-Full Stack Software Engineer • AI Engineer • Backend Developer • Open Source Enthusiast
-</h3>
+### Full Stack Software Engineer | AI Engineer | Backend Developer
 
-<p align="center">
-Building scalable software, AI-powered applications, and modern web solutions that solve real-world problems.
-</p>
+I build scalable software products that combine **backend engineering, artificial intelligence, and modern web technologies** to solve real-world problems. Passionate about designing robust systems, developing intelligent applications, and delivering high-quality digital experiences that create meaningful impact.
 
-<p align="center">
-<a href="https://portfolioawi-308af.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome"></a>
-<a href="https://github.com/abhishekverma19"><img src="https://img.shields.io/github/followers/abhishekverma19?style=for-the-badge&logo=github"></a>
-<a href="https://www.linkedin.com/in/abhishek-prasad-verma-4a33482a3/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-<a href="mailto:vermaawishek1234@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
-</p>
+I believe in writing **clean, maintainable, and scalable code**, continuously learning emerging technologies, and building products that solve real-world challenges.
 
 ---
 
-# 🚀 About Me
+# 🚀 Professional Summary
 
-- 💻 Full Stack Software Engineer specializing in **Java, MERN Stack, AI, and Data Analytics**
-- 🏗️ Built production-ready applications including **DataMind**, **StudyHub**, **GreenCart**, **BloodSync**, and **GadgetHub**
-- 🤖 Passionate about Artificial Intelligence, LLMs, Backend Engineering, and Cloud Technologies
-- ⚡ Experienced in developing secure REST APIs, scalable backend systems, and responsive web applications
-- 📊 Strong foundation in **Data Structures, Algorithms, System Design, OOP, DBMS, Operating Systems, and Computer Networks**
-- 🌱 Continuously learning **Distributed Systems, Microservices, Cloud Computing, Kubernetes, and AI Agents**
-- 🤝 Open to collaborating on impactful software products and open-source projects
+- 💻 Full Stack Software Engineer with expertise in **Java, MERN Stack, AI, Data Analytics, and Backend Development**
+- 🏗️ Designed and developed production-grade applications including **DataMind**, **StudyHub**, **GreenCart**, **BloodSync**, and **GadgetHub**
+- ⚙️ Experienced in developing secure RESTful APIs, scalable backend systems, and responsive web applications
+- 🤖 Passionate about **Artificial Intelligence, Large Language Models (LLMs), Intelligent Automation, and Modern Software Engineering**
+- 📊 Skilled in building analytics dashboards, AI-powered applications, and data-driven solutions
+- ☁️ Familiar with cloud platforms, containerization, deployment workflows, and scalable software architecture
+- 📚 Strong understanding of **Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks, and System Design**
+- 🚀 Enthusiastic about solving complex engineering challenges through clean architecture and modern technologies
+- 🌱 Continuously expanding expertise in Distributed Systems, Cloud Computing, AI Agents, and Enterprise Software Development
 
 ---
 
 # 🏆 Featured Projects
 
-| Project | Description | Tech Stack |
-|----------|-------------|------------|
-| 🧠 **DataMind** | AI-powered analytics platform for intelligent business insights using Large Language Models. | React • TypeScript • Gemini API • Recharts |
-| 📚 **StudyHub** | AI-powered student productivity platform with task management, flashcards, Pomodoro, and GPA tracking. | MERN Stack • Tailwind CSS |
-| 🌱 **GreenCart** | Farm-to-consumer marketplace enabling farmers to sell directly without intermediaries. | MERN Stack • JWT |
-| 🩸 **BloodSync** | Blood donation & exchange management platform built using Java EE technologies. | Java • Servlets • JSP • JDBC • MySQL |
-| 🛒 **GadgetHub** | Full-stack Java e-commerce platform for electronic gadgets. | Java EE • MySQL |
+## 🧠 DataMind
+### AI-Powered Business Intelligence & Data Analytics Platform
+
+An intelligent analytics platform capable of processing CSV, Excel, and PDF datasets to generate actionable business insights using Large Language Models. Features automated preprocessing, exploratory data analysis, KPI generation, anomaly detection, interactive dashboards, and conversational AI.
+
+**Tech Stack:** React • TypeScript • Google Gemini API • Recharts • Tailwind CSS
 
 ---
 
-# 💻 Tech Stack
+## 📚 StudyHub
+### AI-Powered Student Productivity Platform
 
-### Languages
+A modern productivity ecosystem that helps students improve academic performance through AI-assisted learning, task management, flashcards, Pomodoro sessions, GPA tracking, and personalized study tools.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+**Tech Stack:** React • Node.js • Express • MongoDB • Tailwind CSS
 
-### Frontend
+---
 
-React • HTML5 • CSS3 • Tailwind CSS • Bootstrap
+## 🌱 GreenCart
+### Farm-to-Consumer E-Commerce Platform
 
-### Backend
+A MERN Stack marketplace connecting farmers directly with consumers by eliminating intermediaries, ensuring fair pricing, transparent transactions, and seamless online shopping for fresh agricultural products.
 
-Node.js • Express.js • Java Servlets • JSP • JDBC • REST APIs
+**Tech Stack:** MongoDB • Express.js • React • Node.js • JWT Authentication
+
+---
+
+## 🩸 BloodSync
+### Full Stack Java Blood Donation & Exchange System
+
+A Java EE web application that streamlines blood donation and emergency request management by securely connecting donors and recipients through intelligent matching, efficient request handling, and centralized database management.
+
+**Tech Stack:** Java • Servlets • JSP • JDBC • MySQL • Apache Tomcat
+
+---
+
+## 🛒 GadgetHub
+### Full Stack Java E-Commerce Platform
+
+A scalable Java EE e-commerce application for electronic gadgets featuring secure authentication, shopping cart management, order processing, category-based browsing, and optimized relational database architecture.
+
+**Tech Stack:** Java • Servlets • JSP • JDBC • MySQL
+
+---
+
+# 💻 Technical Expertise
+
+### Programming Languages
+
+- Java
+- Python
+- JavaScript
+- TypeScript
+- SQL
+- C++
+- C
+
+### Frontend Development
+
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
+- Bootstrap
+- Responsive Web Design
+
+### Backend Development
+
+- Node.js
+- Express.js
+- Java Servlets
+- JSP
+- JDBC
+- RESTful APIs
 
 ### Databases
 
-MongoDB • MySQL
+- MongoDB
+- MySQL
 
-### AI & Data Science
+### Artificial Intelligence & Data Science
 
-TensorFlow • PyTorch • NumPy • Pandas • Plotly • Matplotlib • Google Gemini API • Power BI
+- Google Gemini API
+- TensorFlow
+- PyTorch
+- NumPy
+- Pandas
+- SciPy
+- Matplotlib
+- Plotly
+- Power BI
 
 ### Cloud & DevOps
 
-Docker • Oracle Cloud • Google Cloud • GitHub Actions
+- Docker
+- Oracle Cloud Infrastructure
+- Google Cloud Platform
+- GitHub Actions
 
-### Tools
+### Tools & Technologies
 
-Git • GitHub • Postman • VS Code • IntelliJ IDEA • Eclipse • NetBeans • Apache Tomcat • Figma
+- Git
+- GitHub
+- Postman
+- VS Code
+- IntelliJ IDEA
+- Eclipse
+- NetBeans
+- Apache Tomcat
+- Figma
+- Canva
+- Adobe Photoshop
+
+---
+
+# 🎯 Areas of Interest
+
+- Backend Engineering
+- Full Stack Development
+- Artificial Intelligence
+- Large Language Models (LLMs)
+- Agentic AI
+- Data Engineering
+- Cloud Computing
+- Distributed Systems
+- System Design
+- Software Architecture
+- Open Source
+
+---
+
+# 🌍 Connect With Me
+
+### 💼 LinkedIn
+
+🔗 https://www.linkedin.com/in/abhishek-prasad-verma-4a33482a3/
+
+### 🌐 Portfolio
+
+🔗 https://portfolioawi-308af.web.app/
+
+### 💻 GitHub
+
+🔗 https://github.com/abhishekverma19
+
+### 📧 Email
+
+📩 vermaawishek1234@gmail.com
 
 ---
 
 # 📈 GitHub Analytics
 
-<p align="center">
+<!-- GitHub Stats -->
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhishekverma19&show_icons=true&theme=tokyonight"/>
+<!-- GitHub Streak -->
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekverma19&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekverma19&theme=tokyonight"/>
-
-</p>
+<!-- Top Languages -->
 
 ---
 
@@ -103,36 +193,35 @@ Git • GitHub • Postman • VS Code • IntelliJ IDEA • Eclipse • NetBean
 
 ---
 
-# 🌍 Connect With Me
+# 📚 Currently Exploring
 
-<p align="center">
-
-<a href="https://www.linkedin.com/in/abhishek-prasad-verma-4a33482a3/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://portfolioawi-308af.web.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
-</a>
-
-<a href="https://github.com/abhishekverma19">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="mailto:vermaawishek1234@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+- Distributed Systems
+- Microservices Architecture
+- Kubernetes
+- AWS Cloud
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Multi-Agent Systems
+- Scalable Backend Engineering
+- Software Architecture
 
 ---
 
-# 💡 Philosophy
+# 🤝 Open to Opportunities
 
-> **"Great software is built by engineers who never stop learning, solving problems, and creating impact."**
+I'm actively seeking opportunities where I can contribute to building scalable software products, intelligent systems, and impactful digital solutions.
+
+I'm always interested in collaborating on projects involving:
+
+- 🚀 Full Stack Development
+- ⚙️ Backend Engineering
+- 🤖 Artificial Intelligence
+- ☁️ Cloud Computing
+- 📊 Data Analytics
+- 🌐 Open Source
+- 🧠 AI-Powered Applications
 
 ---
 
-<h3 align="center">
-⭐ Thanks for visiting my profile! Let's build something amazing together.
-</h3>
+> **"Engineering is not just about writing code—it's about building technology that solves meaningful problems, creates value, and positively impacts people's lives."**
+
+⭐ **Thank you for visiting my profile! Feel free to explore my repositories, connect with me, and let's build something amazing together.**
